@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Baby Chick Image Resize</title>
+    <style>
+        .bg{
+            width:100vw;
+            height:100vh;
+            display:flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items:center;
+        }
+    </style>
+</head>
+<body>
+    <div class="bg">
+        <img id="image" src="https://image.petmd.com/files/styles/978x550/public/2023-11/Chick.jpg" alt="Baby Chick">
+        <div>
+            <button onclick="onIncBtn()">+</button>
+            <button onclick="onDecBtn()">-</button>
+        </div>
+        <p id="warning"></p>
+    </div>
+    <script src="Baby Chick.js"></script>
+</body>
+</html>
